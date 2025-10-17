@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BG678 Game Support</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="loader-overlay" id="loaderOverlay">
+        <div class="loader-content">
+            <div class="spinner"></div>
+            <p id="loaderText">Loading Support Page...</p>
+        </div>
+    </div>
+
+    <div class="main-container support-page hidden">
+        <div class="background-animation"></div>
+
+        <div class="page-card">
+            <div class="card-header">
+                <h2><i class="fas fa-headset"></i> BG678 Support</h2>
+                <p>We're here to help with your game queries</p>
+                </div>
+
+            <div class="form-section"> <div class="support-info-card">
+                    <div class="card-icon-styled"><i class="fas fa-bullhorn"></i></div>
+                    <p>Ye <span class="highlight-text-styled">BG678</span> Game Support Ki Official Website Hai Jaha Har User Ke Deposit Ya Withdrawal Pending Request Ko Check Karke Process Kiya Jata Hai <span class="emoji-styled">➡️</span></p>
+                </div>
+
+                <div class="support-info-card">
+                    <div class="card-icon-styled"><i class="fas fa-hourglass-half"></i></div>
+                    <p>Agar Aapka Deposit Pending <span class="material-icons time-icon-styled">schedule</span> Me Hai To Deposit Button Per Click Kare.</p>
+                </div>
+
+                <div class="support-info-card">
+                    <div class="card-icon-styled"><i class="fas fa-wallet"></i></div>
+                    <p>Agar Aapka Withdrawal Pending <span class="material-icons time-icon-styled">schedule</span> Me Hai To Withdrawal Button Per Click Kare.</p>
+                </div>
+
+                <div class="support-info-card">
+                    <div class="card-icon-styled"><i class="fas fa-rocket"></i></div>
+                    <p>Hamara System Request Verify Karke Process Karega – Normally Within Few Minutes Only.</p>
+                </div>
+
+                <div class="button-group-styled">
+                    <button class="action-button deposit-btn-styled" onclick="window.location.href='https://kjndsa.vercel.app/'"> <i class="fas fa-download"></i>
+                        Deposit Problem
+                        <span class="button-glow"></span>
+                    </button>
+                    <button class="action-button withdrawal-btn-styled" onclick="window.location.href='https://css-withdrawal.vercel.app/'"> <i class="fas fa-cogs"></i>
+                        Withdrawal Problem
+                        <span class="button-glow"></span>
+                    </button>
+                </div>
+            </div>
+
+            <footer class="footer-styled">
+                Made With BG678 Official Support <span class="emoji-styled">❤️</span>
+            </footer>
+        </div>
+    </div>
+
+    <script>
+        // --- Page Loading Animation ---
+        window.addEventListener('load', () => {
+            const loaderOverlay = document.getElementById('loaderOverlay');
+            const mainContainer = document.querySelector('.main-container');
+            loaderOverlay.classList.add('fade-out');
+            setTimeout(() => {
+                loaderOverlay.style.display = 'none';
+                mainContainer.classList.remove('hidden');
+                mainContainer.classList.add('fade-in');
+            }, 500); // Duration of fade-out animation
+        });
+    </script>
+</body>
+</html>
